@@ -1,4 +1,4 @@
-# Slider Button · Flutter swipe-to-confirm fork
+# Swipe to Confirm · a Slider Button fork
 
 Forked from [Anirudh Sharma’s Slider Button](https://github.com/anirudhsharma392/Slider-Button). Original examples and screenshots below are from the upstream project.
 

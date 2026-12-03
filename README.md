@@ -1,4 +1,16 @@
-# Slider Button v2.0.0
+# Slider Button · Flutter swipe-to-confirm fork
+
+Forked from [Anirudh Sharma’s Slider Button](https://github.com/anirudhsharma392/Slider-Button). Original examples and screenshots below are from the upstream project.
+
+## What changed in this fork
+
+- Simplified the draggable-track sizing: the widget derives it from its configured width and height rather than exposing a separate `buttonWidth` parameter.
+- Streamlined the example to one slide-to-confirm button and adjusted the Android demo setup.
+- Kept the upstream completion behavior: `action` runs when a swipe completes successfully, not on every drag update or finger release.
+
+This is a **legacy Dart 2 fork** (`>=2.18.4 <3.0.0`). The package is not configured for Dart 3. See the upstream project above for credits and the original documentation.
+
+## Original usage examples
 ![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103)
 
 This package provides an easy implementation of a Slider Button to cancel current transaction or screen.
